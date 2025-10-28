@@ -134,13 +134,13 @@ Each test will verify:
 
 Phase | Description | Milestones
 -- | -- | --
-Phase 1 | Prototype and Input Handling | Define JSON schema for BPED input. Generate JuPedSim scenario from JSON.
-Phase 2 | Simulation Core Integration | Connect BPED to JuPedSim API. Implement Monte Carlo run management. Basic CSV output.
-Phase 3 | Validation and Documentation | Develop V&V suite. Publish technical documentation and tutorial cases.
-Phase 4 | FDS Coupling | Read FDS visibility/toxicity data (using [fdsvismap](https://github.com/FireDynamics/fdsvismap)).
-Phase 5 | Visualization and Export | Generate ParaView-compatible files. Add Blender export option.
-Phase 6 | Extended Features | Add occupant libraries and behavioral models.
-Phase 7 | BFDS Integration | Link BPED interface and configuration management with the BFDS user interface.
+1 | Prototype and Input Handling | Define JSON schema for BPED input. Generate JuPedSim scenario from JSON.
+2 | Simulation Core Integration | Connect BPED to JuPedSim API. Implement Monte Carlo run management. Basic CSV output.
+3 | Validation and Documentation | Develop V&V suite. Publish technical documentation and tutorial cases.
+4 | FDS Coupling | Read FDS visibility/toxicity data (using [fdsvismap](https://github.com/FireDynamics/fdsvismap)).
+5 | Visualization and Export | Generate ParaView-compatible files. Add Blender export option.
+6 | Extended Features | Add occupant libraries and behavioral models.
+7 | BFDS Integration | Link BPED interface and configuration management with the BFDS user interface.
 
 ## License
 
