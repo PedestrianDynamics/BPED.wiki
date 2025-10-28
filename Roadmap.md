@@ -1,6 +1,6 @@
 ## Overview
 
-BPED (Building Pedestrian Evacuation Dynamics) is an open-source Python tool designed to simplify the use of the JuPedSim pedestrian simulation library for fire safety engineers, fire officers, students, and researchers.
+BPED (Building Pedestrian Evacuation Dynamics) will be an open-source Python tool designed to simplify the use of the JuPedSim pedestrian simulation library for fire safety engineers, fire officers, students, and researchers.
 
 BPED provides is a tool for:
 
@@ -10,6 +10,8 @@ BPED provides is a tool for:
 - Exporting both data and visualization results compatible with [ParaView](https://www.paraview.org/) and [Blender](https://www.blender.org/).
 
 BPED uses the [JuPedSim](https://www.jupedsim.org/) pedestrian dynamics solver.
+
+In a modular fashion, BPED will be integrated in web-based or local graphical user interfaces.  
 
 ## Objectives
 
@@ -102,7 +104,7 @@ Phase | Description | Milestones
 Phase 1 | Prototype and Input Handling | Define JSON schema for BPED input. Generate JuPedSim scenario from JSON.
 Phase 2 | Simulation Core Integration | Connect BPED to JuPedSim API. Implement Monte Carlo run management. Basic CSV output.
 Phase 3 | Validation and Documentation | Develop V&V suite. Publish technical documentation and tutorial cases.
-Phase 4 | FDS Coupling | Read FDS visibility/toxicity data (using Smokeview .smv or field files). Align coordinate systems between BPED and FDS.
+Phase 4 | FDS Coupling | Read FDS visibility/toxicity data (using [fdsvismap](https://github.com/FireDynamics/fdsvismap)).
 Phase 5 | Visualization and Export | Generate ParaView-compatible files. Add Blender export option.
 Phase 6 | Extended Features | Add occupant libraries and behavioral models.
 Phase 7 | BFDS Integration | Link BPED interface and configuration management with the BFDS user interface.
