@@ -1,6 +1,8 @@
 ## Overview
 
-BPED (Building Pedestrian Evacuation Dynamics) will be an open-source Python tool designed to simplify the use of the JuPedSim pedestrian simulation library for fire safety engineers, fire officers, students, and researchers.
+BPED (_Brighter Pedestrian Evacuation Dynamics_ or _Building Pedestrian Evacuation Dynamics_) will be an open-source Python tool designed to simplify the use of the JuPedSim pedestrian simulation library for fire safety engineers, fire officers, students, and researchers.
+
+The BPED name plays with the "biped" word, and is read as `/ˈbaɪpɛd/`.
 
 BPED provides is a tool for:
 
@@ -11,7 +13,33 @@ BPED provides is a tool for:
 
 BPED uses the [JuPedSim](https://www.jupedsim.org/) pedestrian dynamics solver.
 
-In a modular fashion, BPED will be integrated in web-based or local graphical user interfaces.  
+In a modular fashion, BPED will be integrated in web-based or local graphical user interfaces:
+
+```mermaid
+flowchart LR
+    BFDS[BFDS GUI]
+    GUI[Other GUI]
+    json[json text]
+    web[Web UI]
+    BPED[BPED]
+    JuPedSim[JuPedSim Solver]
+    FDS[FDS Smoke data]
+    Blender[Blender Vis]
+    ParaView[ParaView Vis]
+    LO[LibreOffice CSV]
+
+    json-->BPED;
+    web-->BPED;
+    BFDS-->BPED;
+    GUI-->BPED;
+
+    BPED-->JuPedSim
+    BPED-->FDS
+    BPED-->ParaView
+    BPED-->Blender
+    BPED-->LO
+
+```
 
 ## Objectives
 
