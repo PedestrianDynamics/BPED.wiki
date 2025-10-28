@@ -18,26 +18,31 @@ In a modular fashion, BPED will be integrated in web-based or local graphical us
 ```mermaid
 flowchart LR
     BFDS[BFDS GUI]
-    GUI[Other GUI]
     json[json text]
     web[Web UI]
     BPED[BPED]
     JuPedSim[JuPedSim Solver]
+    FDSVismap[FDSVismap]
     FDS[FDS Smoke data]
     Blender[Blender Vis]
     ParaView[ParaView Vis]
     LO[LibreOffice CSV]
 
-    json-->BPED;
-    web-->BPED;
-    BFDS-->BPED;
-    GUI-->BPED;
+    style BPED fill:#f9f,stroke:#333
+    style JuPedSim fill:#47ff47,stroke:#333
+    style FDS fill:#47ff47,stroke:#333
 
-    BPED-->JuPedSim
-    BPED-->FDS
+    web --> json;
+    BFDS --> json;
+    json --> BPED;
+
+    BPED <==> JuPedSim
+
     BPED-->ParaView
     BPED-->Blender
     BPED-->LO
+
+    FDS ==> FDSVismap ==> BPED
 
 ```
 
