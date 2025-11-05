@@ -64,37 +64,37 @@ BPED uses a standardized JSON input file to define each simulation case.
 The input file contains:
 
 - Geometry
- - Path to a DXF file describing building floors.
- - Floor polygons representing navigable areas.
- - Obstacles as exclusion polygons.
- - Occupant positions (starting areas or rooms).
+ - ~~Path to a DXF file describing building floors.~~
+ - ~~Floor polygons representing navigable areas.~~
+ - ~~Obstacles as exclusion polygons.~~
+ - ~~Occupant positions (starting areas or rooms).~~
  - Egress waypoints (doors, stairs, corridors, ramps, sloped surfaces).
  - Places of safety (safe zones or assembly areas).
 - Occupants
- - Number of occupants for each starting position.
+ - ~~Number of occupants for each starting position.~~
  - Physical and behavioral characteristics:
   - Size and body shape parameters.
   - Walking speed as a function of local density.
   - Walking speed as a function of visibility.
   - Pre-movement time distributions.
 - Simulation
-  - Number of Monte Carlo repetitions.
+  - ~~Number of Monte Carlo repetitions.~~
   - Definition of egress decision algorithms (behavioral models).
   - Reference to NIST FDS case results for importing:
    - Visibility fields.
    - Smoke toxicity (FED, gas concentrations, temperature).
 - Geometry Metadata
   - Either standardized DXF layer names, or
-  - Explicit mapping of DXF layers within the JSON input file.
+  - ~~Explicit mapping of DXF layers within the JSON input file.~~
 
 ### Simulation Core
 
-- Interfaces with JuPedSim for agent-based simulation.
-- Manages multiple runs with randomized parameters for Monte Carlo analysis.
+- ~~Interfaces with JuPedSim for agent-based simulation.~~
+- ~~Manages multiple runs with randomized parameters for Monte Carlo analysis.~~
 - Reads and interpolates FDS field data at corresponding spatial locations.
 
 - Outputs:
- - CSV data (trajectories, evacuation times, visibility per occupant).
+ - CSV data (trajectories, ~~evacuation times~~, visibility per occupant).
  - ParaView-compatible visualization files (e.g. .vtp, .vtu) and Blender formats.
 
 ### Output and Visualization
