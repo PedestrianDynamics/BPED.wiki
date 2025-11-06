@@ -123,7 +123,7 @@ BPED will include a Validation and Verification (V&V) suite, based on:
 - NIST technical report: Process for Verification and Validation of Building Fire Evacuation Models
 ([NIST publication link](https://www.nist.gov/publications/process-verification-and-validation-building-fire-evacuation-models)
 )
-- FDS-Evac Verification and Validatio scenarios [[FDS-Evac-Guide](https://github.com/tkorhon1/FDS-Evac-Guide/tree/master/InputFiles)
+- FDS-Evac Verification and Validatio scenarios [FDS-Evac-Guide](https://github.com/tkorhon1/FDS-Evac-Guide/tree/master/InputFiles)
 
 Each test will verify:
 - Correct geometric interpretation.
